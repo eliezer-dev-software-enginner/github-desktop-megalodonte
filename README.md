@@ -55,3 +55,34 @@ Medição local em 12/10/2026, Linux x86_64, com o GitHub Desktop **3.4.13-linux
 | Arquivos descompactados do aplicativo | 429,6 MiB | 191,1 MiB | 238,5 MiB (55,5%) |
 
 Para o tamanho em disco, medi com `du -sb` o diretório `files` da instalação Flatpak e o conteúdo extraído do AppImage com `--appimage-extract`. O AppImage distribuído tem **64,6 MiB** compactado. A comparação de arquivos descompactados não inclui o runtime compartilhado do Flatpak; o AppImage já traz sua JVM reduzida. Os números refletem esta máquina, estas versões e o estado de repouso, podendo variar com repositório aberto, tarefas em execução e sistema operacional.
+
+## Aviso de Propriedade Intelectual e Restrições de Uso
+
+Este software é protegido por direitos de propriedade intelectual. Sua utilização
+não implica a transferência de quaisquer direitos sobre seu código-fonte,
+arquitetura, identidade visual, funcionalidades ou demais materiais que o compõem.
+
+Salvo mediante autorização expressa do autor ou nas hipóteses permitidas pela
+legislação aplicável, é estritamente proibido:
+
+- Realizar engenharia reversa, descompilação ou desmontagem do software;
+- Extrair, modificar ou reproduzir seu código-fonte indevidamente;
+- Replicar, copiar, clonar ou distribuir, total ou parcialmente, seus materiais proprietários;
+- Remover, alterar ou ocultar os créditos de autoria e avisos de propriedade intelectual;
+- Apropriar-se de seus materiais ou reivindicar indevidamente a autoria sobre eles.
+
+Qualquer reprodução ou utilização autorizada deverá preservar os devidos créditos
+ao autor original. A simples atribuição de autoria não substitui a necessidade
+de autorização prévia.
+
+O descumprimento destas disposições poderá resultar nas medidas legais cabíveis.
+
+### Autoria e Créditos
+
+**Autor e desenvolvedor:** Eliezer Assunção de Paulo
+
+**GitHub:** [eliezer-dev-software-enginner](https://github.com/eliezer-dev-software-enginner)
+
+---
+
+© 2026 Eliezer Assunção de Paulo. Todos os direitos reservados.
